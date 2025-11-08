@@ -1,0 +1,127 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap');
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', sans-serif;
+  background-color: #f0f2f5;
+  display: flex;
+  justify-content: center;
+}
+
+.chat-wrapper {
+  width: 450px;
+  max-width: 95%;
+  margin-top: 50px;
+  display: flex;
+  flex-direction: column;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+  overflow: hidden;
+  background-color: #fff;
+}
+
+.chat-header {
+  background-color: #39462C;
+  color: white;
+  padding: 15px;
+  text-align: center;
+}
+
+.chat-header h2 {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 500;
+  font-family: 'Inter', serif;
+}
+
+.chat-header p {
+  margin: 2px 0 0 0;
+  font-size: 14px;
+  font-weight: 400;
+  font-family: 'Inter', sans-serif;
+  opacity: 0.8;
+}
+
+.chat-container {
+  padding: 15px;
+  height: 400px;
+  overflow-y: auto;
+  background-color: #f9f9f9;
+  display: flex;
+  flex-direction: column;
+}
+
+.chat-bubble {
+  max-width: 80%;
+  margin: 8px 0;
+  padding: 10px 15px;
+  border-radius: 20px;
+  word-wrap: break-word;
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.chat-bubble.user {
+  align-self: flex-end;
+  background-color: #39462C;
+  color: white;
+}
+
+.chat-bubble.bot {
+  align-self: flex-start;
+  background-color: #f1f0f0;
+  color: #333;
+}
+
+.resources {
+  margin-top: 5px;
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.resources a {
+  color: #39462C;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.resources a:hover {
+  text-decoration: underline;
+}
+
+.input-area {
+  display: flex;
+  padding: 10px;
+  background-color: #fff;
+  border-top: 1px solid #e0e0e0;
+}
+
+.input-area input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 20px;
+  outline: none;
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.input-area button {
+  margin-left: 10px;
+  padding: 10px 20px;
+  background-color: #39462C;
+  color: #ffffff;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  font-weight: 300;
+  transition: background-color 0.2s;
+}
+
+.input-area button:hover {
+  background-color: #2d3622;
+}
